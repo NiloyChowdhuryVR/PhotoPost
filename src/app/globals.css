@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  @apply bg-background text-text antialiased;
+}
+
+.card {
+  @apply bg-surface rounded-xl shadow-card border border-muted/40;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg font-medium transition-colors;
+}
+
+.btn-primary {
+  @apply bg-accent/90 hover:bg-accent text-white;
+}
+
+.btn-muted {
+  @apply bg-muted hover:bg-muted/80 text-text/80;
+}
+
+.badge {
+  @apply inline-flex items-center gap-2 px-2.5 py-1 rounded-md text-xs font-medium bg-muted text-subtext border border-muted/50;
+}
+
+
