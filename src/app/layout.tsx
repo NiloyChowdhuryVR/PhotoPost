@@ -3,6 +3,14 @@ import './globals.css'
 import { LiveProvider } from '@/components/state/LiveContext'
 import { Navbar } from '@/components/ui/Navbar'
 
+import { startAutoPoster } from '@/lib/auto-poster';
+
+// Start auto-poster only on server-side
+if (typeof window === 'undefined') {
+  startAutoPoster();
+}
+
+
 export const metadata: Metadata = {
   title: 'PhotoPost - Auto Facebook Poster',
   description: 'Post generated photos and captions to Facebook on a schedule',
